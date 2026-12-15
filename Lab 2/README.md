@@ -1,5 +1,7 @@
 # Interactive Prototyping: The Clock of Pi
 
+**Name:** Arnav Whig (aw966)
+
 Does it feel like time is moving strangely during this semester?
 
 For our first Pi project, we will pay homage to the [timekeeping devices of old](https://en.wikipedia.org/wiki/History_of_timekeeping_devices) by making simple clocks.
@@ -8,7 +10,7 @@ It is worth spending a little time thinking about how you mark time, and what wo
 
 **Please indicate anyone you collaborated with on this Lab here.**
 
-Shifen Hong helped me debug something during the setup of the Raspberry PI
+Shifeng Hong helped me debug something during the setup of the Raspberry PI
 
 ## Prep
 
@@ -204,7 +206,7 @@ We strongly discourage literal digital or analog clock display: Be creative.
 
 **Put the names of the people you gave feedback to here. (Even better, add links to their repos here!)**
 
-Shifen Hong
+Shifeng Hong
 
 Andy
 

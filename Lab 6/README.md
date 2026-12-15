@@ -1,3 +1,7 @@
+# Lab 6. Little Interactions Everywhere
+
+**Group members:** Jessica Chon (jc3932), Shifeng Hong (sh2769), Arnav Whig (aw966)
+
 **Part B**
 📸 Include: Screenshot of grid + photo of your Pi setup
 
@@ -11,7 +15,6 @@ Deliverables
 
 **Telephone Charades**
 
-Group members: Jessica Chon (jc3932), Shifeng Hong (sh2769), Arnav Whig (aww96)
 
 Link to project: https://github.com/chonjessica23/Interactive-Lab-Hub/tree/Fall2026/Lab%206/charades 
 
